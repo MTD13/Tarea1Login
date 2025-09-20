@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarea1 Taller de Programacion Web</title>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="wrapper">
+        <img src="img.png" alt="">
+        
+
+        <!--  -->
+        <!-- plantilla login -->
+        <div class="form-wrapper login">
+            <form action="">
+                <h2 class="text-right">Bienvenido</h2>
+                <h2>Login</h2>
+                
+
+                <!--bloque para texbox de ingreso de correo-->
+                <div class="input-box">
+                    <span class="icon"><ion-icon name="mail"></ion-icon></span>
+                    <input type="email" placeholder="Correo electronico" required>
+                </div>
+
+                <!--bloque para texbox de ingreso de contraseña-->
+                <div class="input-box">
+                    <span class="icon"><ion-icon name="lock-closed"></ion-icon></span>
+                    <input type="password" placeholder="Constraseña" required>
+                </div>
+                <div class="social-networks">
+                    <ion-icon name="logo-google"></ion-icon>
+                    <ion-icon name="logo-facebook"></ion-icon>
+                    <ion-icon name="logo-github"></ion-icon>
+                </div>
+                <div class="forgot-pass">
+                    <p> <a href="#" onclick="forgotActive()">¿Olvidaste tú constraseña?</a></p>
+                </div>
+                <button type="submit"> Iniciar Sesion</button>
+                <div class="sign-link">
+                    <p> ¿No tienes una cuenta? <a href="#" onclick="registerActive()"> Registrate</a></p>
+                </div>
+            </form>
+
+        </div>
+        <!-- Olvido de contraseña -->
+        <div class="form-wrapper forgot">
+            <form action="">
+                <h2>Recuperar contraseña</h2>
+                
+
+                
+                <!--bloque para texbox de ingreso de correo-->
+                <div class="input-box">
+                    <span class="icon"><ion-icon name="mail"></ion-icon></span>
+                    <input type="email" placeholder="Correo electronico" required>
+                </div>
+
+                <button type="submit" onclick="newpasswordActive()"> Enviar enlace y cambiar contraseña</button>
+                
+                <div class="sign-link">
+                    <p> ¿Ya tienes una cuenta? <a href="#" onclick="loginActive()"> Inciar Sesion </a></p>
+                </div>
+            </form>
+
+        </div>
+
+        <!--  nueva contraseña -->
+        <div class="form-wrapper newpassword">
+            <form action="">
+                <h2>Cambiar Contraseña</h2>
+
+            
+            <div class="input-box">
+                <span class="icon"><ion-icon name="lock-closed"></ion-icon></span>
+                <input type="password" placeholder="Nueva contraseña" required>
+            </div>
+
+            
+            <div class="input-box">
+                <span class="icon"><ion-icon name="lock-closed"></ion-icon></span>
+                <input type="password" placeholder="Confirmar contraseña" required>
+            </div>
+
+            <button type="submit">Guardar nueva contraseña</button>
+
+            <div class="sign-link">
+                <p><a href="#" onclick="loginActive()">Volver a Inicio de Sesion</a></p>
+        </div>
+    </form>
+</div>
+
+
+        <!-- plantilla registro -->
+        <div class="form-wrapper register">
+            <form action="">
+                <h2>Registrate</h2>
+
+                <!--bloque para texbox de ingreso de correo-->
+                <div class="input-box">
+                    <span class="icon"><ion-icon name="person"></ion-icon>
+                    </span>
+                    <input type="text" placeholder="Nombres y Apellidos" required>
+                </div>
+                <!--bloque para texbox de ingreso de correo-->
+                <div class="input-box">
+                    <span class="icon"><ion-icon name="mail"></ion-icon></span>
+                    <input type="email" placeholder="Correo electronico" required>
+                </div>
+
+                <!--bloque para texbox de ingreso de contraseña-->
+                <div class="input-box">
+                    <span class="icon"><ion-icon name="lock-closed"></ion-icon></span>
+                    <input type="password" placeholder="Constraseña" required>
+                </div>
+                
+                <button type="submit"> Registrarte</button>
+                <div class="sign-link">
+                    <p> ¿Ya tienes una cuenta? <a href="#" onclick="loginActive()"> Inciar Sesion </a></p>
+                </div>
+            </form>
+
+        </div>
+    </div>
+
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+    <script src="script.js"></script>
+</body>
+</html>
